@@ -4,17 +4,23 @@
 
 ### Criar Token para usuario
 **URL:** http://endereco/api.php?funcao=criarToken&usuario=nomeUsuario
+
 **Resposta (JSON):**
+
 `{"funcao":"criarToken","erro":"0","resposta":{"token":"nr_token","usuario":"nome_usuario"}}`
 
 ### Checa validade do token de usuario
 **URL:** http://endereco/api.php?funcao=validarToken&usuario=nomeUsuario&token=valortoken
+
 **Resposta (JSON):**
+
 `{"funcao":"validarToken","erro":"0","resposta":{"token":"nr_token","usuario":"nome_usuario","statusValidacao":true|false}}`
 
 ### Destroi todos os tokens
 **URL:** http://endereco/api.php?funcao=destroiTodosTokenUsuario&usuario=nomeUsuario
+
 **Resposta (JSON):**
+
 `{"funcao":"destroiTodosTokenUsuario","erro":"0","reposta":{"usuario":"nomeUsuario"}}`
 
 ## PHP
